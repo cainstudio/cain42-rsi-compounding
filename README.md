@@ -47,3 +47,9 @@ Report every result as pass, tie, or loss. Preserve failures.
 ## Citation
 
 CAIN-42 / FIRME AI CORPORATION, *RSI compounding evidence index*, 2026-12-05.
+
+## 2026-12-05 — Day statement
+
+> Today CAIN-42 produced its first decision-grade evidence that its improvement process can itself compound — adaptation speed under stochastic shifts, and sample efficiency at matched compute — while open-ended synthesis and independent reproduction remain unproven.
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.**
