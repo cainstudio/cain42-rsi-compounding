@@ -1,3 +1,5 @@
+> **CAIN-42 = decision-grade compounding in constructed worlds.** Adaptation speed under stochastic shifts and sample efficiency at matched compute are decision-grade; open-ended synthesis and independent reproduction are not established.
+
 # CAIN-42 — RSI compounding evidence index
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
